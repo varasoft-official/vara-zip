@@ -1,6 +1,6 @@
 # VARA ZIP
 
-**광고 없는 무료 윈도우 압축 프로그램.** ZIP, 7Z, RAR, ALZ, TAR, ISO 같은 압축 파일을 풀고, ZIP과 7Z로 압축합니다. 배너도, 팝업도, 끼워 넣는 설치도 없습니다.
+**광고 없는 무료 윈도우 압축 프로그램.** ZIP, 7Z, RAR, ALZ, EGG, TAR, ISO 같은 압축 파일을 풀고, ZIP과 7Z로 압축합니다. 배너도, 팝업도, 끼워 넣는 설치도 없습니다.
 
 VARA ZIP은 주식회사 바라소프트가 만든 윈도우용 압축 프로그램입니다. 지금은 **시험판**이며 무료로 쓸 수 있습니다.
 
@@ -8,10 +8,10 @@ VARA ZIP은 주식회사 바라소프트가 만든 윈도우용 압축 프로그
 
 | 항목 | 내용 |
 | :--- | :--- |
-| 최신 버전 | 0.1.2 시험판 (2026-12-22) |
+| 최신 버전 | 0.2.0 시험판 (2026-12-23) |
 | 가격 | 무료 (시험판), 광고 없음 |
 | 운영체제 | 64비트 윈도우 10, 11 |
-| 설치 파일 크기 | 3.0MB |
+| 설치 파일 크기 | 3.8MB |
 | 홈페이지 | https://zip.vara.co.kr |
 | 만든 곳 | 주식회사 바라소프트 (https://vara.co.kr) |
 
@@ -48,7 +48,7 @@ VARA ZIP은 주식회사 바라소프트가 만든 윈도우용 압축 프로그
 
 ```powershell
 # PowerShell 에서 받은 파일의 SHA-256 값 보기
-Get-FileHash .\VARAZIP-0.1.2-setup.exe -Algorithm SHA256
+Get-FileHash .\VARAZIP-0.2.0-setup.exe -Algorithm SHA256
 ```
 
 ---
@@ -56,7 +56,7 @@ Get-FileHash .\VARAZIP-0.1.2-setup.exe -Algorithm SHA256
 ## 주요 기능
 
 ### 풀기
-- ZIP, 7Z, RAR, ALZ, TAR 계열, CAB, ISO, DEB 등을 풉니다 (자세한 목록은 [지원 형식](#지원-형식)).
+- ZIP, 7Z, RAR, ALZ, EGG, TAR 계열, CAB, ISO, WIM, MSI, DEB, RPM, 가상 디스크 등을 풉니다 (자세한 목록은 [지원 형식](#지원-형식)).
 - 압축 파일을 두 번 클릭하면 풀지 않고 안의 파일을 먼저 볼 수 있습니다.
 - 탐색기에서 오른쪽 클릭으로 창을 열지 않고 바로 풉니다.
   - **알아서 풀기**: 안에 여러 개가 들어 있을 때만 새 폴더를 만들어 풉니다.
@@ -66,6 +66,7 @@ Get-FileHash .\VARAZIP-0.1.2-setup.exe -Algorithm SHA256
 
 ### 압축
 - ZIP, 7Z, TAR 계열(TAR, TAR.GZ, TAR.XZ, TAR.ZST, TAR.BZ2), GZ, XZ, ZST로 압축합니다.
+- VARA ZIP 전용 형식(.vara)으로 더 작게 압축할 수 있습니다. 같은 내용의 파일은 한 번만 담고, 암호를 걸면 파일 이름까지 숨깁니다. VARA ZIP에서만 열리므로 다른 사람에게 보낼 파일은 ZIP이나 7Z로 만드세요.
 - 파일이나 폴더를 오른쪽 클릭해 **[‘이름.zip’으로 압축]**을 고르면 바로 만들어집니다.
 - **[압축하기...]**에서 형식, 압축 수준, 암호, 나눌 크기를 정할 수 있습니다.
 - 파일을 VARA ZIP 창에 끌어다 놓아도 압축할 수 있습니다.
@@ -114,7 +115,7 @@ vz x -cp:949 옛파일.zip          파일 이름을 한국어(CP949)로 읽어 
 
 ## 지원 형식
 
-모든 압축 형식을 지원하지는 않습니다. 아래 표가 지금 버전(0.1.2) 기준의 전체 범위입니다.
+자주 쓰는 형식은 대부분 풉니다. 아래 표가 지금 버전(0.2.0) 기준의 전체 범위입니다.
 
 ### 풀 수 있는 형식
 
@@ -132,17 +133,19 @@ vz x -cp:949 옛파일.zip          파일 이름을 한국어(CP949)로 읽어 
 | DEB | 지원 |
 | ALZ | 지원 |
 | 나눠서 압축한 파일, 자동 풀림(EXE) | 지원 |
-| EGG | 시험 전 |
-| LZH | 시험 전 |
-| ARJ | 안 됨 |
-| WIM, MSI, NSIS | 안 됨 |
-| ACE | 안 됨 |
-| UUE | 안 됨 |
-| RPM, CPIO, DMG | 안 됨 |
-| VHD, VMDK, NTFS | 안 됨 |
+| EGG | 지원 |
+| LZH | 지원 (lh2, lh3 등 아주 오래된 일부 방식 제외) |
+| ARJ, ACE | 지원 |
+| UUE | 지원 |
+| WIM, ESD, SWM | 지원 (암호화된 윈도우 업데이트용 ESD 제외) |
+| MSI, NSIS 설치 파일 | 지원 |
+| RPM, CPIO | 지원 |
+| DMG | 지원 |
+| VHD, VHDX, VMDK, QCOW2, VDI | 지원 |
+| 디스크 이미지 (NTFS, FAT, exFAT, ext, HFS+, APFS) | 지원 |
+| VARA (전용 형식) | 지원 |
 
-- **시험 전**: 기능은 있지만 실제 파일로 확인하지 못한 형식입니다.
-- **안 됨**: 아직 풀지 못합니다. 이 밖에 옛 ZIP 압축 방식 일부와 PKWARE 강력 암호화(Strong Encryption)로 잠긴 ZIP도 풀지 못합니다.
+- 풀지 못하는 것: 암호화된 윈도우 업데이트용 ESD, 아주 오래된 일부 LZH 방식(lh2, lh3 등), 옛 ZIP 압축 방식 일부, PKWARE 강력 암호화(Strong Encryption)로 잠긴 ZIP.
 
 ### 압축할 수 있는 형식
 
@@ -152,6 +155,7 @@ vz x -cp:949 옛파일.zip          파일 이름을 한국어(CP949)로 읽어 
 | 7Z | 지원 | AES-256 |
 | TAR, TAR.GZ, TAR.XZ, TAR.ZST, TAR.BZ2 | 지원 | 없음 |
 | GZ, XZ, ZST | 지원 | 없음 |
+| VARA (전용 형식, VARA ZIP에서만 열림) | 지원 | AES-256-GCM (파일 이름까지 숨김) |
 | RAR | 안 됨 (풀기만) | |
 
 ---
@@ -243,7 +247,7 @@ ARM 윈도우에서는 탐색기 우클릭 메뉴가 동작하지 않습니다. 
 <details>
 <summary><b>모든 압축 파일을 풀 수 있나요?</b></summary>
 
-아닙니다. ZIP, 7Z, RAR, ALZ, TAR 계열, ISO 등은 풀 수 있지만 WIM, MSI, ARJ, ACE, RPM 등은 아직 지원하지 않습니다. 형식별 지원 여부는 위 [지원 형식](#지원-형식) 표에 모두 적었습니다.
+자주 쓰는 형식은 대부분 풀 수 있습니다. ZIP, 7Z, RAR, ALZ, EGG부터 ISO, WIM, MSI, 가상 디스크까지 위 [지원 형식](#지원-형식) 표에 적은 형식을 지원합니다. 다만 암호화된 윈도우 업데이트용 ESD와 아주 오래된 일부 LZH 방식(lh2, lh3 등)은 풀지 못합니다.
 </details>
 
 <details>
@@ -285,7 +289,7 @@ RAR은 풀기만 됩니다. UnRAR 라이선스가 RAR을 만드는 데 쓰는 �
 <details>
 <summary><b>ALZ 파일도 풀 수 있나요?</b></summary>
 
-ALZ는 풀 수 있습니다. EGG는 기능은 있지만 실제 파일로 확인하기 전이라 표에 ‘시험 전’으로 적어 두었습니다.
+네, ALZ와 EGG 둘 다 풀 수 있습니다.
 </details>
 
 <details>
@@ -312,6 +316,7 @@ ALZ는 풀 수 있습니다. EGG는 기능은 있지만 실제 파일로 확인�
 
 | 버전 | 날짜 | 주요 내용 |
 | :--- | :--- | :--- |
+| [0.2.0](https://github.com/varasoft-official/vara-zip/releases/tag/v0.2.0) | 2026-12-23 | 풀 수 있는 형식 추가(ARJ, ACE, WIM, MSI, NSIS, RPM, CPIO, DMG, 가상 디스크 등), 7Z 압축·풀기 엔진을 직접 만들어 교체, ZIP 「최대」와 RAR 풀기 속도 개선, 전용 형식 .vara 추가 |
 | [0.1.2](https://github.com/varasoft-official/vara-zip/releases/tag/v0.1.2) | 2026-12-22 | 7Z 압축·풀기에서 여러 CPU 코어를 더 고르게 쓰도록 개선, 이미 압축된 파일(동영상 등) 판별 보완, 처음 열 때 기본 앱 고르기 안내. zip.vara.co.kr 에 처음 공개한 버전 |
 | 0.1.1 | 2026-12-22 | 공개 전 내부 버전(배포 안 함). 옛 한글(CP949) 이름이 든 CAB 의 파일 이름이 깨지던 문제 수정 |
 | 0.1.0 | 2026-12-22 | 공개 전 내부 버전(배포 안 함). 첫 시험판. 화면, 탐색기 우클릭 메뉴, 파일 연결, 끌어 넣기·끌어 내기, 명령줄 도구 `vz.exe` |
