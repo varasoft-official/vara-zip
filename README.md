@@ -8,7 +8,7 @@ VARA ZIP은 주식회사 바라소프트가 만든 윈도우용 압축 프로그
 
 | 항목 | 내용 |
 | :--- | :--- |
-| 최신 버전 | 0.2.2 시험판 (2026-12-29) |
+| 최신 버전 | 0.2.3 시험판 (2026-12-29) |
 | 가격 | 무료 (시험판), 광고 없음 |
 | 운영체제 | 64비트 윈도우 10, 11 |
 | 설치 파일 크기 | 4.0MB |
@@ -48,7 +48,7 @@ VARA ZIP은 주식회사 바라소프트가 만든 윈도우용 압축 프로그
 
 ```powershell
 # PowerShell 에서 받은 파일의 SHA-256 값 보기
-Get-FileHash .\VARAZIP-0.2.2-setup.exe -Algorithm SHA256
+Get-FileHash .\VARAZIP-0.2.3-setup.exe -Algorithm SHA256
 ```
 
 ---
@@ -115,7 +115,7 @@ vz x -cp:949 옛파일.zip          파일 이름을 한국어(CP949)로 읽어 
 
 ## 지원 형식
 
-자주 쓰는 형식은 대부분 풉니다. 아래 표가 지금 버전(0.2.2) 기준의 전체 범위입니다.
+자주 쓰는 형식은 대부분 풉니다. 아래 표가 지금 버전(0.2.3) 기준의 전체 범위입니다.
 
 ### 풀 수 있는 형식
 
@@ -316,6 +316,7 @@ RAR은 풀기만 됩니다. UnRAR 라이선스가 RAR을 만드는 데 쓰는 �
 
 | 버전 | 날짜 | 주요 내용 |
 | :--- | :--- | :--- |
+| [0.2.3](https://github.com/varasoft-official/vara-zip/releases/tag/v0.2.3) | 2026-12-29 | RAR 풀기가 빨라짐(1GB 글 파일 검사 1.8초 → 1.1초). 만드는 파일은 0.2.2 와 같음 |
 | [0.2.2](https://github.com/varasoft-official/vara-zip/releases/tag/v0.2.2) | 2026-12-29 | 전용 형식 .vara 와 7Z 압축·풀기가 여러 CPU 코어를 더 고르게 써서 빨라짐, ZIP·7Z 「최대」는 더 작게. 0.2.2 로 만든 .vara 는 0.2.1 에서도 열림 |
 | [0.2.1](https://github.com/varasoft-official/vara-zip/releases/tag/v0.2.1) | 2026-12-24 | 전용 형식 .vara 를 더 작게: 블록마다 두 가지 압축 방식 가운데 더 작은 쪽을 고르고, 내용이 달라지는 자리에서 블록을 나눔. 0.2.1 로 만든 .vara 는 0.2.1 이상에서 열림 |
 | [0.2.0](https://github.com/varasoft-official/vara-zip/releases/tag/v0.2.0) | 2026-12-23 | 풀 수 있는 형식 추가(ARJ, ACE, WIM, MSI, NSIS, RPM, CPIO, DMG, 가상 디스크 등), 7Z 압축·풀기 엔진을 직접 만들어 교체, ZIP 「최대」와 RAR 풀기 속도 개선, 전용 형식 .vara 추가 |
