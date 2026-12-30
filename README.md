@@ -8,7 +8,7 @@ VARA ZIP은 주식회사 바라소프트가 만든 윈도우용 압축 프로그
 
 | 항목 | 내용 |
 | :--- | :--- |
-| 최신 버전 | 0.2.5 시험판 (2026-12-29) |
+| 최신 버전 | 0.2.6 시험판 (2026-12-30) |
 | 가격 | 무료 (시험판), 광고 없음 |
 | 운영체제 | 64비트 윈도우 10, 11 |
 | 설치 파일 크기 | 4.0MB |
@@ -48,7 +48,7 @@ VARA ZIP은 주식회사 바라소프트가 만든 윈도우용 압축 프로그
 
 ```powershell
 # PowerShell 에서 받은 파일의 SHA-256 값 보기
-Get-FileHash .\VARAZIP-0.2.5-setup.exe -Algorithm SHA256
+Get-FileHash .\VARAZIP-0.2.6-setup.exe -Algorithm SHA256
 ```
 
 ---
@@ -115,7 +115,7 @@ vz x -cp:949 옛파일.zip          파일 이름을 한국어(CP949)로 읽어 
 
 ## 지원 형식
 
-자주 쓰는 형식은 대부분 풉니다. 아래 표가 지금 버전(0.2.5) 기준의 전체 범위입니다.
+자주 쓰는 형식은 대부분 풉니다. 아래 표가 지금 버전(0.2.6) 기준의 전체 범위입니다.
 
 ### 풀 수 있는 형식
 
@@ -316,6 +316,7 @@ RAR은 풀기만 됩니다. UnRAR 라이선스가 RAR을 만드는 데 쓰는 �
 
 | 버전 | 날짜 | 주요 내용 |
 | :--- | :--- | :--- |
+| [0.2.6](https://github.com/varasoft-official/vara-zip/releases/tag/v0.2.6) | 2026-12-30 | 큰 파일이 든 7Z 풀기가 빨라짐(340MB 동영상 7Z 검사 0.59초 → 0.44초, 1GB 글 7Z 1.18초 → 1.07초), .vara 는 CPU 에 맞는 경로를 골라 씀 |
 | [0.2.5](https://github.com/varasoft-official/vara-zip/releases/tag/v0.2.5) | 2026-12-29 | 작은 파일이 많은 solid RAR 풀기가 빨라짐(28,497개 검사 0.94초 → 0.69초), 스레드 하나일 때 RAR 풀기 25~40% 빨라짐, 드문 조건의 RAR 오판 가능성 수정 |
 | [0.2.4](https://github.com/varasoft-official/vara-zip/releases/tag/v0.2.4) | 2026-12-29 | RAR 풀기가 한 번 더 빨라짐(파일 28,497개 검사 2.4초 → 0.23초, 1GB 글 파일 1.1초 → 0.88초). 만드는 파일은 그대로 |
 | [0.2.3](https://github.com/varasoft-official/vara-zip/releases/tag/v0.2.3) | 2026-12-29 | RAR 풀기가 빨라짐(1GB 글 파일 검사 1.8초 → 1.1초). 만드는 파일은 0.2.2 와 같음 |
