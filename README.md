@@ -8,7 +8,7 @@ VARA ZIP은 주식회사 바라소프트가 만든 윈도우용 압축 프로그
 
 | 항목 | 내용 |
 | :--- | :--- |
-| 최신 버전 | 0.2.13 시험판 (2026-12-31) |
+| 최신 버전 | 0.2.14 시험판 (2026-12-31) |
 | 가격 | 무료 (시험판), 광고 없음 |
 | 운영체제 | 64비트 윈도우 10, 11 |
 | 설치 파일 크기 | 4.0MB |
@@ -48,7 +48,7 @@ VARA ZIP은 주식회사 바라소프트가 만든 윈도우용 압축 프로그
 
 ```powershell
 # PowerShell 에서 받은 파일의 SHA-256 값 보기
-Get-FileHash .\VARAZIP-0.2.13-setup.exe -Algorithm SHA256
+Get-FileHash .\VARAZIP-0.2.14-setup.exe -Algorithm SHA256
 ```
 
 ---
@@ -115,7 +115,7 @@ vz x -cp:949 옛파일.zip          파일 이름을 한국어(CP949)로 읽어 
 
 ## 지원 형식
 
-자주 쓰는 형식은 대부분 풉니다. 아래 표가 지금 버전(0.2.13) 기준의 전체 범위입니다.
+자주 쓰는 형식은 대부분 풉니다. 아래 표가 지금 버전(0.2.14) 기준의 전체 범위입니다.
 
 ### 풀 수 있는 형식
 
@@ -316,6 +316,7 @@ RAR은 풀기만 됩니다. UnRAR 라이선스가 RAR을 만드는 데 쓰는 �
 
 | 버전 | 날짜 | 주요 내용 |
 | :--- | :--- | :--- |
+| [0.2.14](https://github.com/varasoft-official/vara-zip/releases/tag/v0.2.14) | 2026-12-31 | 보조 모니터의 작은 아이콘·크게 열리던 창 고침, 분할 압축 이름으로 열기 |
 | [0.2.13](https://github.com/varasoft-official/vara-zip/releases/tag/v0.2.13) | 2026-12-31 | 이어 붙인 XZ·덧붙은 GZ·BZ2 끝까지 풀기, 여러 모니터 화면 바로잡음 |
 | [0.2.12](https://github.com/varasoft-official/vara-zip/releases/tag/v0.2.12) | 2026-12-31 | 끝이 잘린 ZIP 검사 경고, 오류 안내 우리말로, 체크 상자 새로 그림 |
 | [0.2.11](https://github.com/varasoft-official/vara-zip/releases/tag/v0.2.11) | 2026-12-31 | ZST 풀기 2배 이상 빠르게, 파일 하나 .bz2 만들기, 화면 표시 문제 다섯 가지 수정 |
