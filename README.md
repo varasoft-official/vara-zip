@@ -8,7 +8,7 @@ VARA ZIP은 주식회사 바라소프트가 만든 윈도우용 압축 프로그
 
 | 항목 | 내용 |
 | :--- | :--- |
-| 최신 버전 | 0.2.10 시험판 (2026-12-31) |
+| 최신 버전 | 0.2.11 시험판 (2026-12-31) |
 | 가격 | 무료 (시험판), 광고 없음 |
 | 운영체제 | 64비트 윈도우 10, 11 |
 | 설치 파일 크기 | 4.0MB |
@@ -48,7 +48,7 @@ VARA ZIP은 주식회사 바라소프트가 만든 윈도우용 압축 프로그
 
 ```powershell
 # PowerShell 에서 받은 파일의 SHA-256 값 보기
-Get-FileHash .\VARAZIP-0.2.10-setup.exe -Algorithm SHA256
+Get-FileHash .\VARAZIP-0.2.11-setup.exe -Algorithm SHA256
 ```
 
 ---
@@ -65,7 +65,7 @@ Get-FileHash .\VARAZIP-0.2.10-setup.exe -Algorithm SHA256
 - 나눠서 압축한 파일과 자동 풀림(EXE) 파일도 풉니다.
 
 ### 압축
-- ZIP, 7Z, TAR 계열(TAR, TAR.GZ, TAR.XZ, TAR.ZST, TAR.BZ2), GZ, XZ, ZST로 압축합니다.
+- ZIP, 7Z, TAR 계열(TAR, TAR.GZ, TAR.XZ, TAR.ZST, TAR.BZ2), GZ, XZ, ZST, BZ2로 압축합니다.
 - VARA ZIP 전용 형식(.vara)으로 더 작게 압축할 수 있습니다. 같은 내용의 파일은 한 번만 담고, 암호를 걸면 파일 이름까지 숨깁니다. VARA ZIP에서만 열리므로 다른 사람에게 보낼 파일은 ZIP이나 7Z로 만드세요.
 - 파일이나 폴더를 오른쪽 클릭해 **[‘이름.zip’으로 압축]**을 고르면 바로 만들어집니다.
 - **[압축하기...]**에서 형식, 압축 수준, 암호, 나눌 크기를 정할 수 있습니다.
@@ -115,7 +115,7 @@ vz x -cp:949 옛파일.zip          파일 이름을 한국어(CP949)로 읽어 
 
 ## 지원 형식
 
-자주 쓰는 형식은 대부분 풉니다. 아래 표가 지금 버전(0.2.10) 기준의 전체 범위입니다.
+자주 쓰는 형식은 대부분 풉니다. 아래 표가 지금 버전(0.2.11) 기준의 전체 범위입니다.
 
 ### 풀 수 있는 형식
 
@@ -154,7 +154,7 @@ vz x -cp:949 옛파일.zip          파일 이름을 한국어(CP949)로 읽어 
 | ZIP | 지원 | AES-256 (기본), ZipCrypto |
 | 7Z | 지원 | AES-256 |
 | TAR, TAR.GZ, TAR.XZ, TAR.ZST, TAR.BZ2 | 지원 | 없음 |
-| GZ, XZ, ZST | 지원 | 없음 |
+| GZ, XZ, ZST, BZ2 | 지원 | 없음 |
 | VARA (전용 형식, VARA ZIP에서만 열림) | 지원 | AES-256-GCM (파일 이름까지 숨김) |
 | RAR | 안 됨 (풀기만) | |
 
@@ -316,6 +316,7 @@ RAR은 풀기만 됩니다. UnRAR 라이선스가 RAR을 만드는 데 쓰는 �
 
 | 버전 | 날짜 | 주요 내용 |
 | :--- | :--- | :--- |
+| [0.2.11](https://github.com/varasoft-official/vara-zip/releases/tag/v0.2.11) | 2026-12-31 | ZST 풀기 2배 이상 빠르게, 파일 하나 .bz2 만들기, 화면 표시 문제 다섯 가지 수정 |
 | [0.2.10](https://github.com/varasoft-official/vara-zip/releases/tag/v0.2.10) | 2026-12-31 | 화면에서 찾은 문제 네 가지 수정, 목록 상자 새로 그림, tar.bz2 2.5% 작게 |
 | [0.2.9](https://github.com/varasoft-official/vara-zip/releases/tag/v0.2.9) | 2026-12-30 | XZ 만들기 진행 표시가 100%에서 멈춰 보이던 것과 .xz 크기가 0 B로 나오던 것을 고침 |
 | [0.2.8](https://github.com/varasoft-official/vara-zip/releases/tag/v0.2.8) | 2026-12-30 | tar.xz·.xz 만들기를 자체 압축 엔진으로(212MB 묶음 보통 11.2초 → 3.6초, 최대 62.9초 → 4.9초) |
