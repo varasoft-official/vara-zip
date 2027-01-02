@@ -8,7 +8,7 @@ VARA ZIP은 주식회사 바라소프트가 만든 윈도우용 압축 프로그
 
 | 항목 | 내용 |
 | :--- | :--- |
-| 최신 버전 | 0.2.63 시험판 (2027-01-02) |
+| 최신 버전 | 0.2.64 시험판 (2027-01-02) |
 | 가격 | 무료 (시험판), 광고 없음 |
 | 운영체제 | 64비트 윈도우 10, 11 |
 | 설치 파일 크기 | 4.0MB |
@@ -48,7 +48,7 @@ VARA ZIP은 주식회사 바라소프트가 만든 윈도우용 압축 프로그
 
 ```powershell
 # PowerShell 에서 받은 파일의 SHA-256 값 보기
-Get-FileHash .\VARAZIP-0.2.63-setup.exe -Algorithm SHA256
+Get-FileHash .\VARAZIP-0.2.64-setup.exe -Algorithm SHA256
 ```
 
 ---
@@ -115,7 +115,7 @@ vz x -cp:949 옛파일.zip          파일 이름을 한국어(CP949)로 읽어 
 
 ## 지원 형식
 
-자주 쓰는 형식은 대부분 풉니다. 아래 표가 지금 버전(0.2.63) 기준의 전체 범위입니다.
+자주 쓰는 형식은 대부분 풉니다. 아래 표가 지금 버전(0.2.64) 기준의 전체 범위입니다.
 
 ### 풀 수 있는 형식
 
@@ -316,6 +316,7 @@ RAR은 풀기만 됩니다. UnRAR 라이선스가 RAR을 만드는 데 쓰는 �
 
 | 버전 | 날짜 | 주요 내용 |
 | :--- | :--- | :--- |
+| [0.2.64](https://github.com/varasoft-official/vara-zip/releases/tag/v0.2.64) | 2027-01-02 | TAR 계열도 안의 내용 고치기 |
 | [0.2.63](https://github.com/varasoft-official/vara-zip/releases/tag/v0.2.63) | 2027-01-02 | ZIP 수준 8이 7보다 커지던 것 고침 |
 | [0.2.62](https://github.com/varasoft-official/vara-zip/releases/tag/v0.2.62) | 2027-01-02 | 암호 걸린 7Z·VARA도 다시 압축 없이 고침 |
 | [0.2.61](https://github.com/varasoft-official/vara-zip/releases/tag/v0.2.61) | 2027-01-02 | 파일 많은 VARA 열기 두 배 빠름 |
